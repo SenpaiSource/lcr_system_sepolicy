@@ -1041,6 +1041,8 @@
 /data/misc/dmesgd/test                                            dmesgd_data_file
 /data/misc/emergencynumberdb                                      emergency_data_file
 /data/misc/emergencynumberdb/test                                 emergency_data_file
+/data/misc/gamedrivers                                            apk_data_file
+/data/misc/gamedrivers/test                                       apk_data_file
 /data/misc/gatekeeper                                             gatekeeper_data_file
 /data/misc/gatekeeper/test                                        gatekeeper_data_file
 /data/misc/incidents                                              incident_data_file
