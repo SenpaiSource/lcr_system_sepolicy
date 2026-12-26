@@ -47,6 +47,7 @@ selinux_check_access(zygote_next)
 # done to determine if the file should inherit setgid. In this case, setgid on the file is
 # undesirable, so suppress the denial.
 dontaudit zygote_next self:global_capability_class_set { sys_resource fsetid };
+dontaudit zygote_next tmpfs:file { read write getattr };
 
 # Allow Native Zygote to change its niceness
 allow zygote_next self:global_capability_class_set sys_nice;
